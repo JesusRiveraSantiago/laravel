@@ -1,0 +1,63 @@
+@extends('app')
+@section('titulo','Lista de Personas')
+@section('botones')
+ <a class="btn btn-outline-light" href="{{route('personas.create')}}">+ Nueva</a>
+@endsection
+
+@section('contenido')
+
+<div class="row">
+
+                <div class="col-sm-12">
+
+                    <div class="card border-secondary">
+
+                        <div class="card-body">
+            
+                            <table class="datatable table table-hover">
+
+                                <thead class="bg-dark text-white">
+                                    <tr>
+                                        <th>#</th>
+                                        <th>Nombre</th>
+                                        <th>Fecha Nacimiento</th>
+                                        <th>Género</th>
+                                        <th style="width: 20px;">Ver</th>
+                                        <th style="width: 20px;">Editar</th>
+                                        <th style="width: 20px;">Eliminar</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody>
+
+                                    <tr>
+                                        <td>...</td>
+                                        <td>...</td>
+                                        <td>...</td>
+                                        <td>...</td>
+                                        <td>
+                                            <a class="btn btn-sm btn-info" href="">Ver</a>
+                                        </td>
+                                        <td>
+                                            <a class="btn btn-sm btn-warning" href="">Editar</a>
+                                        </td>
+                                        <td>
+                                            <form action="">
+                                                <button class="btn btn-sm btn-danger">Eliminar</button>
+                                            </form>
+                                        </td>
+                                    </tr>
+
+                                </tbody>
+
+                            </table>
+
+                        </div>
+            
+                    </div>
+
+                </div>
+
+            </div>
+
+@endsection
