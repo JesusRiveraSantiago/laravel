@@ -17,6 +17,17 @@
                 <a class="nav-link" href="#">Comentarios</a>
             </li>
 
+
+            <li class="nav-item">
+                <a class="nav-link" href="{{route('config')}}">Config</a>
+            </li>
+
+
+            <li class="nav-item">
+                <a class="nav-link" href="{{route('perfil')}}">Perfil</a>
+            </li>
+
+
         </ul>
 
     </div>

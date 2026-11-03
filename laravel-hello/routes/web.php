@@ -1,10 +1,14 @@
 <?php
 
+use App\Http\Controllers\ControllerNavigation;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-})->name('home');
+
+
+
+Route::get('/',[ControllerNavigation::class, 'home']) -> name('home');
+Route::get('/config',[ControllerNavigation::class, 'config']) -> name('config');
+Route::get('/perfil',[ControllerNavigation::class, 'perfil']) -> name('perfil');
 
 Route::get('/personas', function(){
 return view('modules.personas.index');
