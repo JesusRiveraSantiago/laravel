@@ -29,12 +29,16 @@
                                 </thead>
 
                                 <tbody>
+                                    
+                                    @foreach ($data as $item)
+                                        
+                                   
 
                                     <tr>
-                                        <td>...</td>
-                                        <td>...</td>
-                                        <td>...</td>
-                                        <td>...</td>
+                                        <td>{{$item->id_persona}}</td>
+                                        <td>{{$item->nombre}}</td>
+                                        <td>{{$item->f_nacimiento}}</td>
+                                        <td>{{$item->genero}}</td>
                                         <td>
                                             <a class="btn btn-sm btn-info" href="">Ver</a>
                                         </td>
@@ -47,6 +51,8 @@
                                             </form>
                                         </td>
                                     </tr>
+
+                                     @endforeach
 
                                 </tbody>
 
