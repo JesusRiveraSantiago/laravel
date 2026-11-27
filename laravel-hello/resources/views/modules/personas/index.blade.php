@@ -40,7 +40,7 @@
                                         <td>{{$item->f_nacimiento}}</td>
                                         <td>{{$item->genero}}</td>
                                         <td>
-                                            <a class="btn btn-sm btn-info" href="">Ver</a>
+                                            <a class="btn btn-sm btn-info" href="{{route('personas.show',$item)}}">Ver</a>
                                         </td>
                                         <td>
                                             <a class="btn btn-sm btn-warning" href="">Editar</a>

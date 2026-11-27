@@ -14,16 +14,19 @@
 
                             <div class="card-body">
                 
-                                <form action="">
+                                <form action="{{route('personas.store')}}" method="POST">
+
+                                    @csrf
 
                                     <div class="mb-3">
                                         <label for="">Nombre</label>
-                                        <input class="form-control" type="text">
+                                        <input class="form-control" type="text" name="nombre">
+
                                     </div>
 
                                     <div class="mb-3">
                                         <label for="">Fecha Nacimiento</label>
-                                        <input class="form-control" type="date">
+                                        <input class="form-control" type="date" name="fecha">
                                     </div>
                                     
                                     <div class="mb-3">
