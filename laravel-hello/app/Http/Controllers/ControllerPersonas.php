@@ -62,6 +62,8 @@ class ControllerPersonas extends Controller
     public function edit(Persona $persona)
     {
         //
+     return view('modules.personas.edit', compact('persona'));
+
     }
 
     /**
